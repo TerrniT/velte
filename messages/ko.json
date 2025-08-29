@@ -1,0 +1,11 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "안녕하세요, {name}님!",
+	"welcome_title": "Velte에 오신 것을 환영합니다",
+	"welcome_subtitle": "TailwindCSS, TypeScript, ESLint, i18n(Paraglide)이 포함된 현대적인 SvelteKit 스타터 템플릿",
+	"current_time": "현재 시간",
+	"language_switching": "언어 전환",
+	"get_started": "시작하기",
+	"built_with_love": "SvelteKit, TailwindCSS, TypeScript, Paraglide로 ❤️을 담아 제작되었습니다",
+	"current_locale": "현재 로케일"
+}

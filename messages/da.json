@@ -1,0 +1,11 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hej, {name} fra da!",
+	"welcome_title": "Velkommen til Velte",
+	"welcome_subtitle": "En moderne SvelteKit starter skabelon med TailwindCSS, TypeScript, ESLint og i18n (Paraglide)",
+	"current_time": "Nuværende tid",
+	"language_switching": "Skift sprog",
+	"get_started": "Kom i gang",
+	"built_with_love": "Bygget med ❤️ ved hjælp af SvelteKit, TailwindCSS, TypeScript og Paraglide",
+	"current_locale": "Nuværende sprog"
+}
